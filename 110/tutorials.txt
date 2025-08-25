@@ -1,0 +1,4 @@
+DECIMAL
+#include <iomanip>
+cout.setf(ios::fixed|ios::showpoint);
+cout << setprecision(# OF DECIMAL PLACES);
